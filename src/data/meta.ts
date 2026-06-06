@@ -3,7 +3,7 @@ import { PersonalInfo } from "@/types";
 export const personalInfo: PersonalInfo = {
   name: "Mithilesh KS",
   role: "Aspiring Full Stack Developer | Cybersecurity Enthusiast | AI Builder",
-  email: "mithilesh.28csb@licet.ac.in",
+  email: "mithileshofficial06@gmail.com",
   phone: "+91 6380409380",
   linkedin: "https://linkedin.com/in/mithilesh06/",
   github: "https://github.com/mithileshofficial06",
@@ -30,7 +30,7 @@ export const socialLinks = [
   },
   {
     name: "Email",
-    url: "mailto:mithilesh.28csb@licet.ac.in",
+    url: "mailto:mithileshofficial06@gmail.com",
     icon: "mail",
   },
 ];

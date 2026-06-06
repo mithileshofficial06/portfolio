@@ -7,8 +7,8 @@ import { Mail, Linkedin, Github, FileDown } from "lucide-react";
 const CONTACT_CARDS = [
   {
     label: "Email",
-    value: "mithilesh.28csb@licet.ac.in",
-    href: "mailto:mithilesh.28csb@licet.ac.in",
+    value: "mithileshofficial06@gmail.com",
+    href: "mailto:mithileshofficial06@gmail.com",
     icon: Mail,
     download: false,
   },

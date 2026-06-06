@@ -3,6 +3,32 @@ import { Project } from "@/types";
 export const projects: Project[] = [
   {
     id: 1,
+    name: "CodeMap",
+    badge: "Dev Tool",
+    description:
+      "Interactive codebase architecture visualizer that instantly maps any GitHub repository. Features D3-powered dependency graphs, semantic clustering, health scoring, execution flow detection, and AI chat powered by Gemini 2.0.",
+    stack: ["Next.js", "D3.js", "Gemini API", "Redis", "Turborepo"],
+    type: "Dev Tool / AI",
+    status: "Completed",
+    impact: "Helps developers understand unfamiliar codebases in seconds",
+    github: "https://github.com/mithileshofficial06/codemap",
+    live: "https://codebase-api.vercel.app/",
+  },
+  {
+    id: 2,
+    name: "GlowSpot Hyderabad",
+    badge: "Full Stack",
+    description:
+      "AI-powered luxury beauty salon marketplace with virtual try-on, weather-driven skincare recommendations, AI wedding planner with dynamic budget rebalancing, and voice-enabled beauty advisor using SSE streaming.",
+    stack: ["Next.js", "Zustand", "Canvas API", "Llama Vision", "Framer Motion"],
+    type: "Full Stack / AI Platform",
+    status: "Completed",
+    impact: "Premium beauty experience for Hyderabad's luxury market",
+    github: "https://github.com/mithileshofficial06/glowspot",
+    live: "https://glowspot.vercel.app/",
+  },
+  {
+    id: 3,
     name: "NaviLens AR",
     badge: "In Dev",
     description:
@@ -15,7 +41,7 @@ export const projects: Project[] = [
     live: null,
   },
   {
-    id: 2,
+    id: 4,
     name: "EduGenie",
     badge: "Full Stack",
     description:
@@ -28,7 +54,7 @@ export const projects: Project[] = [
     live: null,
   },
   {
-    id: 3,
+    id: 5,
     name: "VaxiTrack",
     badge: "Social Impact",
     description:
@@ -41,7 +67,7 @@ export const projects: Project[] = [
     live: null,
   },
   {
-    id: 4,
+    id: 6,
     name: "Interface Elevation",
     badge: "Freelance",
     description:
@@ -54,7 +80,7 @@ export const projects: Project[] = [
     live: "https://lnkd.in/gZBHgAnt",
   },
   {
-    id: 5,
+    id: 7,
     name: "KalyanaKonnection",
     badge: "Social Impact",
     description:
@@ -67,7 +93,7 @@ export const projects: Project[] = [
     live: null,
   },
   {
-    id: 6,
+    id: 8,
     name: "AI Security Scanner",
     badge: "Cybersecurity",
     description:
@@ -80,7 +106,7 @@ export const projects: Project[] = [
     live: null,
   },
   {
-    id: 7,
+    id: 9,
     name: "CNN Breed Classifier",
     badge: "ML",
     description:
