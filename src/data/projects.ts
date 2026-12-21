@@ -24,7 +24,7 @@ export const projects: Project[] = [
     type: "Full Stack / AI Platform",
     status: "Completed",
     impact: "Premium beauty experience for Hyderabad's luxury market",
-    github: "https://github.com/mithileshofficial06/glowspot",
+    github: null,
     live: "https://glowspot.vercel.app/",
   },
   {
@@ -102,7 +102,7 @@ export const projects: Project[] = [
     type: "Cybersecurity / AI Tool",
     status: "Completed",
     impact: "Automates vulnerability detection for web developers",
-    github: "https://github.com/mithileshofficial06/AI_Automated_Security_scanner",
+    github: null,
     live: null,
   },
   {
